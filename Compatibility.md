@@ -45,7 +45,7 @@ Plugin | Description
 [CoinsEngine](https://www.spigotmc.org/resources/84121/) | Pay players with custom currencies. ⭐ **Highly Recommended, Vault integration**
 
 # 🧩 Optional Plugins
-There are a few integrations with other plugins available to improve your experience with LootConomy. They all are completely optional!
+There are a few integrations with other plugins available to improve your experience with ExcellentJobs. They all are completely optional!
 
 Plugin | Description
 -- | --
