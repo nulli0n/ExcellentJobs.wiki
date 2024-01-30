@@ -14,7 +14,8 @@
 <li>🔖 <a href="https://github.com/nulli0n/ExcellentJobs-spigot/wiki/PlaceholderAPI">PlaceholderAPI</a></li>
 </ul>
 
-<!--<h2>📚 Other</h2>
+<h2>📚 Other</h2>
 <ul>
-<li>🪛 <a href="https://github.com/nulli0n/ExcellentJobs-spigot/wiki/Developer-API">Developer API</a></li>
-</ul>-->
+<li>📗 <a href="https://github.com/nulli0n/ExcellentJobs-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>
+<!--<li>🪛 <a href="https://github.com/nulli0n/ExcellentJobs-spigot/wiki/Developer-API">Developer API</a></li>-->
+</ul>
