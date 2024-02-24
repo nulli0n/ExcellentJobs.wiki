@@ -17,7 +17,8 @@ List of all available Action Types to use in job objectives with objective names
 * `kill_mythic_mob` - Player have to kill certain MythicMob. **[Mythic Mob Names]**
 * `tame_entity` - Player have to tame certain entity. [[Entity Type]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
 * `breed_entity` - Player have to breed certain entity. [[Entity Type]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
-* `shear_entity` - Player have to shear certain entity. [[Entity Type]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
+* `shear_entity` - Player have to shear certain entity (sheeps only). [[Entity Type]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
+* `milk_entity` - Player have to milk certain entity (cows, goats only). [[Entity Type]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
 * `launch_projectile` - Player have to shoot/launch certain projectile. [[Entity Type]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)
 * `brew_potion` - Player have to brew potion with certain effect. [[Potion Effect Type]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
 * `drink_potion` - Player have to drink potion with certain effect. [[Potion Effect Type]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
